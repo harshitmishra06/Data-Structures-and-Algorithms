@@ -18,3 +18,7 @@ var combinationSum3 = function (k, n) {
   backtrack([], 1, n);
   return result;
 };
+
+
+// Time-Complexity = O(9!/(k-1)! .(9-k)!)
+// Space- Complexity = O(k)

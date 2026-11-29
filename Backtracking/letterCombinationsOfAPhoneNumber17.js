@@ -29,4 +29,5 @@ var letterCombinations = function (digits) {
 };
 
 
-//
+// Time-Complexity = O(n.4^n)
+// Space-Complexity = O(n.4^n) if result is considered as extra space otherwise = O(n)

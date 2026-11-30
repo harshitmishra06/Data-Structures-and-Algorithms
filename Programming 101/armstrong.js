@@ -1,4 +1,4 @@
-function palindrome(num) {
+function armstrong(num) {
   let copy = num;
   let rem = 0;
   let result = 0;
@@ -13,5 +13,5 @@ function palindrome(num) {
     return "Num is not Armstrong";
   }
 }
-let res = palindrome(143);
+let res = armstrong(143);
 console.log(res);

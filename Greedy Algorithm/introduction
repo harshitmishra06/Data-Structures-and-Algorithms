@@ -1,0 +1,58 @@
+Greedy is a problem solving approach where we ake locally optimal choices  with a hope that it will lead to global optimal solution.
+
+" Take best choice at the moment , without worrying about the future ."
+
+
+* COIN CHANGE PROBLEM :-  
+---------------------------
+
+[1,2,5,10]  amount = 26   [minimum coins]
+
+coin of 10 = 2
+coin of 5 = 1
+coin of 1 = 1
+
+
+
+* KNAPSACK PROBLEM :-(Fractional Knapsack)
+--------------------------------------------
+
+value = [60,100,120]                        w = 50 [max wweight]
+weight = [10,20,30]                        [maximum value]
+
+
+
+* TYPES OF PROBLEMS :-
+-------------------------
+
+1- Optimization Problem (min/max result)
+
+-> Activity Selection / Interval Scheduling
+-> Fractional Knapsack 
+-> Job Sequencing with Deadlines.
+
+
+2- Graph Problems 
+
+-> MST (Kruskals / Prims Algo)
+-> Shortest Path
+
+
+3- Scheduling Problems
+
+-> CPU Scheduling
+
+
+4- Games / Puzzles and much more.
+
+
+-------------------------------------------------------------------------
+
+* GREEDY PROBLEM HINTS :-
+-----------------------------
+
+1- Max number of ....
+2- Min cost / Max profit
+3- Schedule / Allocate / Assign efficiently
+4- Shortest / smallest / largest / longest (with constraints)
+5- Non-ovverlapping intervals.

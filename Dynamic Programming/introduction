@@ -1,0 +1,38 @@
+By Richard Bellman(in 1950's)
+
+- Applied Mathematics and Optimization.
+- DP - intelligently lazy
+( Don't repeat yourself- Why do the hardwork again , when you can store once and reuse).
+
+Google Maps , DNA matching  alignment algorithms , stock market predictions and video games.
+
+Dynamic Programming -> Optimization technique.
+Why we use DP ? -> To reduce time complexity and space - complexity.
+
+
+-----------------------------------------------------------------------------------------------------------------------------
+
+DEFINITION :- DP is an optimization technique used to solve problems that can be broken down into overlapping sub-problems that
+              have an optimal sub-structure. 
+
+
+OVERLAPPING SUBPROBLEMS :- While solving a big problem we repeatedly solve same smaller problems.
+
+OPTIMAL STRUCTURE :- The solution to the big problem can be constructed from solution of smaller subproblems.
+
+
+" DP IS ABOUT STORING AND REUSING THE RESULTS OF SMALLER SUBPROBLEMS , INSTEAD OF RECALCULATING AGAIN."
+
+We can say that DP is Optimised recursion.
+-------------------------------------------
+
+DP TYPES :-
+------------
+
+1D - ( Fibonacci , Climbing Stairs).
+2D - (Grid Problem ,0/1 Knapsack).
+Subsequences (LCS(longest common subsequence) , Subset sum).
+String (Palindrome , Partioning).
+Trees / Graphs (Counting paths , DP with DFS).
+Bitmask DP (TSP[Travellling Sales Person] Problem , subset).
+Matrix-Chain-Multiplication.
